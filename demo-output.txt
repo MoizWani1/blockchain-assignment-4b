@@ -1,0 +1,14 @@
+PASS  Compiled StudentRegistry.sol with solc 0.8.28
+PASS  Deploy: status=1, block=1
+      tx: 0xbdbb8148cb002429157697e97ee4a5dfff9a457013c56bcb5bf87624228835b7
+      contract: 0xF2E246BB76DF876Cef8b38ae84130F4F55De395b
+PASS  addStudent: status=1, block=2
+      tx: 0x9256f338a6e8bd4fa4d08d48e50d4cfdcd103630f058b0d1322f060037693a0c
+PASS  getStudent(101) after add:    (101, 'Demo Student', 21, 'Computer Science')
+PASS  updateStudent: status=1, block=3
+      tx: 0x74ccc7dfe912372c234b96fd38feb17864c9f9c46008a3028d2be0c4329e1974
+PASS  getStudent(101) after update: (101, 'Demo Student', 22, 'Software Engineering')
+PASS  addStudent: reverted (Student already exists)
+PASS  getStudent: reverted (Student does not exist)
+PASS  updateStudent: reverted (Student does not exist)
+PASS  Existing data remains unchanged after rejected operations
